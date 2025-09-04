@@ -1,0 +1,1 @@
+This is a sample text file for testing Huffman encoding and decoding. It contains various characters to ensure proper compression.
